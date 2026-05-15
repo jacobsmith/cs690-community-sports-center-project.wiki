@@ -64,4 +64,7 @@ Software to track the status, availability, condition, and assignment of equipme
 
 [Keep an itemized balance on the user's account](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/12)
 
+## Constraints
 
+1. UI will be console-based
+2. Requires the latest dotnet version (currently 10)
