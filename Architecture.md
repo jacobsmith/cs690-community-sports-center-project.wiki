@@ -1,0 +1,2 @@
+<img width="1131" height="1004" alt="image" src="https://github.com/user-attachments/assets/d48ac2a9-39c5-49b2-8e82-700d23992306" />
+This is the class diagram. Each piece of equipment may have many reservations and many damage reports. The application will have the responsibility for ensuring that items are not double-booked.
