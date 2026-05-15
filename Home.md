@@ -45,7 +45,7 @@ Software to track the status, availability, condition, and assignment of equipme
 
 [Damaged equipment cannot be checked out](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/4)
 
-
+[Equipment can be checked back in](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/13)
 
 ### Status/Condition
 [Update condition to one of damaged | undamaged](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/7)
