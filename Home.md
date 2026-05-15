@@ -64,6 +64,28 @@ Software to track the status, availability, condition, and assignment of equipme
 
 [Keep an itemized balance on the user's account](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/12)
 
+## Non-Functional Requirements
+
+System should be self-documenting and easy for anyone to use with little to no training.
+
+This assumes that, like many community centers, a broad array of people may be using this software, including people who may not be familiar with computers. As such, we should not include "short cuts" or jargon, but rather make sure it is approachable and easy to interact with.
+
+## Prioritization
+
+Tickets are prioritized in the following large groups:
+
+### High
+- Catalog and checkout system
+Without the ability to add items to a catalog and then check them out to people, none of the other functionality matters. Included in this is also requiring a name and phone number of the checking out user. This way, even if the software does not yet handle damages, etc., a human could call them and request payment for damages (or ask them to return the item if they forgot).
+
+### Medium
+- User monetization in-app
+This is going under the assumption that damage is a somewhat common problem and needs to be accounted for to ensure the long-term stability of the community center. With this, we can keep track of how much a given user owes.
+
+### Low
+A few "nice-to-have" features, like archiving/unarchiving pieces of equipment and placing additional checks around who can check something out (i.e., users who have not yet paid for damages cannot check out additional equipment). These could be handled by humans with training, so are lower priority, but would make the software nicer to use and more robust.
+
+
 ## Constraints
 
 1. UI will be console-based
