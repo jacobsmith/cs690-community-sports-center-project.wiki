@@ -17,7 +17,7 @@ Evening
 Before closing, Marcus looks around the equipment room. Some items are checked out, some are damaged, and some were returned late. “We need a simple way to track availability, condition, reservations, and responsibility,” he thinks.
 
 ## Business requirement
-Software to track the status, availability, condition, and assignment of equipment at a community sports center.
+Software for employees to track the status, availability, condition, and assignment of equipment at a community sports center.
 
 ## Use Cases
 - Enter equipment into catalog
@@ -66,9 +66,13 @@ Software to track the status, availability, condition, and assignment of equipme
 
 ## Non-Functional Requirements
 
-System should be self-documenting and easy for anyone to use with little to no training.
+1. System should be self-documenting and easy for anyone to use with little to no training.
 
 This assumes that, like many community centers, a broad array of people may be using this software, including people who may not be familiar with computers. As such, we should not include "short cuts" or jargon, but rather make sure it is approachable and easy to interact with.
+
+2. System should be built in a way that future expansion could allow for users to self-checkout
+
+Due to time and scope issues, we are not planning to implement a self-service checkout for users. However, we should keep that idea in mind from a software architecture standpoint to allow for the development of that in the future.
 
 ## Prioritization
 
