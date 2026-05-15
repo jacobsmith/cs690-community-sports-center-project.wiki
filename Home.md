@@ -94,3 +94,9 @@ A few "nice-to-have" features, like archiving/unarchiving pieces of equipment an
 
 1. UI will be console-based
 2. Requires the latest dotnet version (currently 10)
+
+
+## Prototype Drawing
+
+This does not have all of the views, but gives an idea for the flow the application would expect to expose.
+<img width="1418" height="486" alt="image" src="https://github.com/user-attachments/assets/f88657ec-e0ec-471a-a3a1-4329928e291e" />
