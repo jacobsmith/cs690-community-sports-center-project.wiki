@@ -15,3 +15,10 @@ A student comes in to return soccer balls late from yesterday’s practice. Marc
 
 Evening
 Before closing, Marcus looks around the equipment room. Some items are checked out, some are damaged, and some were returned late. “We need a simple way to track availability, condition, reservations, and responsibility,” he thinks.
+
+## Business requirement
+Software to track the status, availability, condition, and assignment of equipment at a community sports center.
+
+## Use Cases
+[ TODO ]
+- link out to functional/non-functional requirements as Issues here
