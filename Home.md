@@ -28,3 +28,4 @@ Software to track the status, availability, condition, and assignment of equipme
 
 [ TODO ]
 - link out to functional/non-functional requirements as Issues here
+[Take name and phone number for each user](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/11)
