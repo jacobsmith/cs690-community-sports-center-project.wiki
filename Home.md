@@ -26,18 +26,42 @@ Software to track the status, availability, condition, and assignment of equipme
 - Assign damages to a user's account
 - Create users that can check out equipment
 
-[ TODO ]
-- link out to functional/non-functional requirements as Issues here
+## Requirements
 
-[Take name and phone number for each user](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/11)
-[Keep an itemized balance on the user's account](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/12)
-[Place refundable amount of equipment value on user's balance until item is returned](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/10)
-[Track damage amount on user account](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/9)
-[View all damaged equipment](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/8)
-[Update condition to one of damaged | undamaged](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/7)
-[Assign piece of equipment to user for given time](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/6)
-[User with outstanding balance cannot check out additional items](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/5)
-[Damaged equipment cannot be checked out](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/4)
-[Archive/Unarchive piece of equipment](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/3)
+### Equipment Catalog
+
 [View list of equipment](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/2)
+
 [Add new equipment into catalog](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/1)
+
+[Archive/Unarchive piece of equipment](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/3)
+
+
+### Assignment
+
+[Assign piece of equipment to user for given time](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/6)
+
+[User with outstanding balance cannot check out additional items](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/5)
+
+[Damaged equipment cannot be checked out](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/4)
+
+
+
+### Status/Condition
+[Update condition to one of damaged | undamaged](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/7)
+
+[View all damaged equipment](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/8)
+
+
+### Assign Damages
+[Place refundable amount of equipment value on user's balance until item is returned](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/10)
+
+[Track damage amount on user account](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/9)
+
+
+### Create Users
+[Take name and phone number for each user](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/11)
+
+[Keep an itemized balance on the user's account](https://github.com/jacobsmith/cs690-community-sports-center-project/issues/12)
+
+
