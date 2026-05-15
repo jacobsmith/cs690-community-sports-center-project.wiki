@@ -20,5 +20,11 @@ Before closing, Marcus looks around the equipment room. Some items are checked o
 Software to track the status, availability, condition, and assignment of equipment at a community sports center.
 
 ## Use Cases
+- Enter equipment into catalog
+- Assign equipment to individuals and time slots
+- Update the status/condition of an item
+- Assign damages to a user's account
+- Create users that can check out equipment
+
 [ TODO ]
 - link out to functional/non-functional requirements as Issues here
