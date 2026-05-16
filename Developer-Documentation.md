@@ -1,0 +1,3 @@
+This project is a DotNet 10 console application. It utilizes SQLite for the database store.
+
+To work on the application, you can download the git repo and then run `dotnet restore` to install dependencies. If this is your first time running the application (as a developer, not a user), you will also need to install `dotnet tool install -g dotnet-ef` and then run `dotnet ef database update` to apply migrations to your local database.
