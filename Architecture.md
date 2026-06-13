@@ -12,16 +12,21 @@ This is the activity diagram walking through expected actions. It is the culmina
 <img width="457" height="1103" alt="5_Checkout_Equipment" src="https://github.com/user-attachments/assets/f04e8a75-1fb9-4bcd-a0d1-5811fccecd48" />
 Checkout Equipment Activity Diagram
 
+<hr />
 <img width="200" height="1103" alt="4_Add_Equipment" src="https://github.com/user-attachments/assets/e5529c18-d67b-4378-954b-0ac63f96a042" />
 Add Equipment Activity Diagram
 
+<hr />
 <img width="242" height="1103" alt="3_Add_Borrower" src="https://github.com/user-attachments/assets/aa569033-6154-4d20-8876-7899b42025a6" />
 Add Borrower Activity Diagram
 
 
+<hr />
 <img width="242" height="1103" alt="2_Check_in_Equipment" src="https://github.com/user-attachments/assets/5c3958ac-c57b-40e1-bf1d-a5b3fd9a1dd8" />
 Check in equipment Activity Diagram
 
+
+<hr />
 <img width="242" height="1103" alt="1_View_Equipment_Inventory" src="https://github.com/user-attachments/assets/7a73e5f2-dc85-49c0-aca7-5b5dcb4e012e" />
 View Inventory Diagram
 
