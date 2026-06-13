@@ -4,25 +4,27 @@ Hello, Employees, and welcome to SportsTracker! This document will provide you w
 
 This is the main screen. From here, you can navigate to submenus to perform additional actions.
 
+## Add Equipment
+
 <img width="377" height="187" alt="image" src="https://github.com/user-attachments/assets/7aea4026-669f-4119-b5fd-983fe56c8110" />
 
 
-## Add Equipment
-
 This screen allows you to add equipment. Enter in the name of the item and its value. In the future, we will track user damages.
-
-<img width="196" height="78" alt="image" src="https://github.com/user-attachments/assets/452ed36f-2b6f-4222-8351-fa5bf5c29eb0" />
 
 
 ## Add Borrower
 
-Here, you can add a borrower into the system.
+<img width="196" height="78" alt="image" src="https://github.com/user-attachments/assets/452ed36f-2b6f-4222-8351-fa5bf5c29eb0" />
 
 
-<img width="351" height="183" alt="image" src="https://github.com/user-attachments/assets/d34f1d4c-14dc-4c59-9eb1-98b10f1546d7" />
+
+Here, you can add a borrower into the system. Follow the prompts to enter their name and phone number.
 
 
 ## Checkout Screen
+
+
+<img width="351" height="183" alt="image" src="https://github.com/user-attachments/assets/d34f1d4c-14dc-4c59-9eb1-98b10f1546d7" />
 
 The checkout screen is where most interactions will take place. It lists all items that are currently in the inventory. You can select multiple items by pressing "Spacebar". Then, press "Enter" to continue to the next screen.
 
@@ -38,9 +40,11 @@ Then, you select the date the user is borrowing for. Currently, overnight rental
 
 You can then choose what time the checkout begins, followed by what time the checkout is expected to be back.
 
+
+## Check In
+
 <img width="384" height="181" alt="image" src="https://github.com/user-attachments/assets/29a472b0-51af-4fb6-8960-085b6596fa0d" />
 
 
-## Check In
 
 Finally, you can check equipment back in. Just like the checkout screen, simply select the items to return with "Spacebar" and then press "Enter" to continue. Now those items will be back in the inventory and available to be checked out.
