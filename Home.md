@@ -26,7 +26,7 @@ Software for employees to track the status, availability, condition, and assignm
 - Assign damages to a user's account
 - Create users that can check out equipment
 
-## Requirements
+## Functional Requirements
 
 ### Equipment Catalog
 
