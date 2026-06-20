@@ -9,7 +9,7 @@ This is the main screen. From here, you can navigate to submenus to perform addi
 <img width="377" height="187" alt="image" src="https://github.com/user-attachments/assets/7aea4026-669f-4119-b5fd-983fe56c8110" />
 
 
-This screen allows you to add equipment. Enter in the name of the item and its value. In the future, we will track user damages.
+This screen allows you to add equipment. Enter in the name of the item and its value.
 
 
 ## Add Borrower
@@ -26,7 +26,7 @@ Here, you can add a borrower into the system. Follow the prompts to enter their 
 
 <img width="351" height="183" alt="image" src="https://github.com/user-attachments/assets/d34f1d4c-14dc-4c59-9eb1-98b10f1546d7" />
 
-The checkout screen is where most interactions will take place. It lists all items that are currently in the inventory. You can select multiple items by pressing "Spacebar". Then, press "Enter" to continue to the next screen.
+The checkout screen is where most interactions will take place. It lists all items that are currently in the inventory. The Item that the user wants to check out.
 
 <img width="257" height="177" alt="image" src="https://github.com/user-attachments/assets/f53327e4-fb5a-44f3-b6b3-cdc9f22a2db9" />
 
@@ -38,7 +38,7 @@ Then, you select the date the user is borrowing for. Currently, overnight rental
 
 <img width="310" height="282" alt="image" src="https://github.com/user-attachments/assets/8a743348-ff2e-4f2f-80fa-5f8a4da2cebb" />
 
-You can then choose what time the checkout begins, followed by what time the checkout is expected to be back.
+You can then choose what time the checkout begins, followed by what time the checkout is expected to be back. Please note that not all times may be available, as we filter out times that are already reserved for someone else.
 
 
 ## Check In
@@ -47,4 +47,16 @@ You can then choose what time the checkout begins, followed by what time the che
 
 
 
-Finally, you can check equipment back in. Just like the checkout screen, simply select the items to return with "Spacebar" and then press "Enter" to continue. Now those items will be back in the inventory and available to be checked out.
+Finally, you can check equipment back in. You will take each item that is being returned and assess if it has any damages or not. If there is damage, it will ask you for the amount to charge the user for that damage. You can then note if the user has paid or not. NOTE: the user will not be able to check out new items until all outstanding charges are paid.
+
+## View Damages
+
+<img width="472" height="152" alt="image" src="https://github.com/user-attachments/assets/5447d1f3-892c-46c1-b048-0d11451bfd7b" />
+
+In the "View Damages" section, you can view all of the outstanding damaged equipment. As equipment is fixed, you can come here to mark the damage as fixed. Note that they payment of the damage and the fix are two separate actions (as some items may need to be sent back to a factory for refurbishment, etc.).
+
+## View Borrowers
+
+<img width="476" height="167" alt="image" src="https://github.com/user-attachments/assets/ea7413d4-bf29-401b-a225-a398c136e3b6" />
+
+The "View Borrowers" section will allow you to see each borrower, what they have checked out, as well as the total amount of damages left to be paid on their account. You can then enter their ID to mark it as paid or "Q" to quit back to the main menu.
