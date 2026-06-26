@@ -26,7 +26,7 @@ Here, you can add a borrower into the system. Follow the prompts to enter their 
 
 <img width="351" height="183" alt="image" src="https://github.com/user-attachments/assets/d34f1d4c-14dc-4c59-9eb1-98b10f1546d7" />
 
-The checkout screen is where most interactions will take place. It lists all items that are currently in the inventory. The Item that the user wants to check out.
+The checkout screen is where most interactions will take place. It lists all items that are currently in the inventory and eligible to be checked out (i.e., that are not damaged).
 
 <img width="257" height="177" alt="image" src="https://github.com/user-attachments/assets/f53327e4-fb5a-44f3-b6b3-cdc9f22a2db9" />
 
