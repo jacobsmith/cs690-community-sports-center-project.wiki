@@ -32,6 +32,8 @@ The checkout screen is where most interactions will take place. It lists all ite
 
 Here you can either Select an existing borrower or create a new borrower.
 
+> Note: a user who has unpaid damages will not be allowed to check out additional equipment.
+
 <img width="201" height="187" alt="image" src="https://github.com/user-attachments/assets/198715a3-fdf2-4370-9d2f-7e3c030ef4cd" />
 
 Then, you select the date the user is borrowing for. Currently, overnight rentals are not allowed.
@@ -60,3 +62,7 @@ In the "View Damages" section, you can view all of the outstanding damaged equip
 <img width="476" height="167" alt="image" src="https://github.com/user-attachments/assets/ea7413d4-bf29-401b-a225-a398c136e3b6" />
 
 The "View Borrowers" section will allow you to see each borrower, what they have checked out, as well as the total amount of damages left to be paid on their account. You can then enter their ID to mark it as paid or "Q" to quit back to the main menu.
+
+## View All Equipment
+
+In this screen, you can toggle items in or out of the inventory. This may be useful for seasonal items - winter equipment may go into storage and no longer be able to be checked out.
